@@ -51,3 +51,13 @@ $$
 * \\ 기호는 줄바꿈 의미 
 
 ![젤리 사진](c:/my_blog/jelly.png)
+
+<!-- docs:configuration:aed4a419 -->
+## Configuration
+
+Configuration is validated on startup so a typo fails fast instead of at request time.
+
+- Log the effective configuration at startup without printing secrets.
+- Do not commit secrets, tokens or private keys.
+- Use different configuration per environment.
+<!-- /docs:configuration:aed4a419 -->
